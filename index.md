@@ -2,7 +2,7 @@
 
 **Effective date:** 2 December 2026
 
-DhatuSaar AI ("the app") is developed by [Your Name / DayPilot Team] as an academic project at [College Name]. This policy explains what information the app uses and how it is handled.
+DhatuSaar AI ("the app") is developed by Jidnyasa Pagare. This policy explains what information the app uses and how it is handled.
 
 ## 1. Information the app uses
 
@@ -52,6 +52,6 @@ If this policy changes, the updated version will be posted on this page with a n
 
 ## 10. Contact
 
-For questions about this policy, contact:
-[Your Name]
-Email: [your-email@gmail.com]
+For questions about this policy, contact:  
+Jidnyasa Pagare  
+Email: [pagarejidnyasa8@gmail.com](mailto:pagarejidnyasa8@gmail.com)
