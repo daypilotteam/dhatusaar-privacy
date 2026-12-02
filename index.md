@@ -54,4 +54,4 @@ If this policy changes, the updated version will be posted on this page with a n
 
 For questions about this policy, contact:  
 Jidnyasa Pagare  
-Email: [pagarejidnyasa8@gmail.com](mailto:pagarejidnyasa8@gmail.com)
+Email: pagarejidnyasa8@gmail.com
